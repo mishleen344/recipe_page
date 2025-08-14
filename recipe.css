@@ -1,3 +1,8 @@
+@font-face {
+    font-family: "outfit";
+    src: url("assets/fonts/outfit/Outfit-VariableFont_wght.ttf"), format("truetype");
+}
+
 :root {
     --maincolor: #f3e5d8;
 }
@@ -9,6 +14,7 @@
 }
 
 body {
+    font-family: 'outfit', sans-serif;
     display: flex;
     justify-content: center;
     align-items: center;
